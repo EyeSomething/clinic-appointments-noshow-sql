@@ -1,0 +1,6 @@
+department_name,total_appointments,completed_visits,no_shows,no_show_rate_pct,avg_wait_mins,lost_noshow_revenue
+Cardiology,786,659,83,10.56,23.6,21580.0
+Primary Care,821,626,137,16.69,17.7,17810.0
+Pediatrics,818,639,109,13.33,14.5,15805.0
+Dermatology,377,281,71,18.83,14.7,13845.0
+Orthopedics,398,312,56,14.07,25.9,12880.0

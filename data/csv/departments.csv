@@ -1,0 +1,6 @@
+department_id,department_name,visit_fee
+1,Primary Care,130.0
+2,Dermatology,195.0
+3,Cardiology,260.0
+4,Orthopedics,230.0
+5,Pediatrics,145.0

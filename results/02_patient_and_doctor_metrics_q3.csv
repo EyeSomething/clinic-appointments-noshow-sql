@@ -1,0 +1,9 @@
+doctor_name,department_name,scheduled_visits,completed_visits,avg_wait_mins
+Dr. Priya Patel,Cardiology,397,331,23.0
+Dr. Daniel Park,Cardiology,389,328,24.1
+Dr. Hannah Wright,Pediatrics,413,328,14.7
+Dr. Sarah Lin,Primary Care,415,327,17.9
+Dr. Kevin Morales,Orthopedics,398,312,25.9
+Dr. James Foster,Pediatrics,405,311,14.3
+Dr. Omar Hassan,Primary Care,406,299,17.6
+Dr. Rachel Brooks,Dermatology,377,281,14.7
